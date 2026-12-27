@@ -1,0 +1,9 @@
+study	outcome	arm	time	measure	value	unit	source
+R01	Wait	A	Day 30	Mean	9	hours	Table 3
+R01	Wait	A	Day 7	Mean	12	days	Table 2
+R04	Visits	B	Day 30	Count	32	visits	Table S1
+R04	Visits	B	Day 30	Count	31	visits	Table S2
+R02	Steps	B	Day 7	Mean	1560	steps	Table 1
+R05	Pace	A	Day 7	Mean	7	min/km	
+R06	Sleep	B	Day 7	Mean	6.4	hours	Table S3
+R07	Rating	A	Day 7	Median	4	points	Fig 2
