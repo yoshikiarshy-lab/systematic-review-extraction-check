@@ -11,6 +11,8 @@ Checking the numbers alone misses the difference in units. Comparing row 2 with 
 
 [Try the free Excel exercise](#try-it-in-excel) · [Check your answers](#answer-key) · [Preview the log](#a-duplicate-in-the-review-log) · [Offline checker, US$14](#when-the-offline-checker-fits)
 
+**Running a review meeting?** [Download the one-page worksheet (PDF)](ReviewPair-meeting-worksheet.pdf?raw=1). Print it or save a copy to type in the three questions. The discussion key is on the same page. Share a blank copy with your co-reviewer and compare notes.
+
 ## Try it in Excel
 
 Download [Reviewer A](reviewer-A.tsv) and [Reviewer B](reviewer-B.tsv) from their file pages using **Download raw file**. Each file contains eight fictional records. You can do the whole exercise in Excel.
